@@ -16,6 +16,7 @@ Load the right file based on what the user needs:
 | `references/base-setup.md` | Initial VPS setup, Node.js, brew, security hardening |
 | `references/api2cli.md` | Creating CLIs from REST APIs |
 | `references/services.md` | Managing systemd services, webhooks |
+| `references/setup-jobs-notification.md` | Cron job notifications via delivery/announce to Telegram threads |
 
 ## Quick Commands
 
